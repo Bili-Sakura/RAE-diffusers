@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "diffusers-rae"
+version = "0.1.0"
+description = "Diffusers-style Representation Autoencoder (RAE) and DiT-DH components."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "diffusers>=0.30.1",
+    "torch",
+    "safetensors",
+    "transformers>=4.56.2",
+    "timm==0.9.16",
+    "einops",
+    "numpy",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "torchdiffeq"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
