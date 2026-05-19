@@ -1,7 +1,22 @@
-## Diffusion Transformers with Representation Autoencoders (RAE)<br><sub>Official PyTorch Implementation</sub>
+## Diffusion Transformers with Representation Autoencoders (RAE)<br><sub>Diffusers integration</sub>
 
-### [Paper](https://arxiv.org/abs/2510.11690) | [Project Page](https://rae-dit.github.io/) 
+### [Paper](https://arxiv.org/abs/2510.11690) | [Project Page](https://rae-dit.github.io/) | [Diffusers guide](README_DIFFUSERS.md)
 
+This repository provides **native [Diffusers](https://github.com/huggingface/diffusers)** components for RAE + DiT-DH, following the layout of [NiT-diffusers](https://github.com/Bili-Sakura/NiT-diffusers.git). All model code lives under `src/diffusers` (no legacy `stage1` / `stage2` modules).
+
+```bash
+pip install -e .
+python scripts/convert_rae_to_diffusers.py --help
+python scripts/sample_rae.py --help
+```
+
+See [README_DIFFUSERS.md](README_DIFFUSERS.md) for conversion, sampling, and upstreaming notes.
+
+---
+
+## Legacy training documentation
+
+The sections below describe the original training workflow. Training scripts were removed in favor of the Diffusers-based inference stack; use the [deprecated-gpu branch](https://github.com/bytetriper/RAE/tree/deprecated-gpu) for the prior training codebase.
 
 This repository contains **PyTorch/GPU** and **TorchXLA/TPU** implementations of our paper: 
 Diffusion Transformers with Representation Autoencoders. For JAX/TPU implementation, please refer to [diffuse_nnx](https://github.com/willisma/diffuse_nnx)
